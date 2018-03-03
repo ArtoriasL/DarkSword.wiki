@@ -1,1 +1,1 @@
-Welcome to the DarkSword wiki!
+欢迎来到 DarkSword wiki!
