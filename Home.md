@@ -1,6 +1,6 @@
 # 欢迎来到 DarkSword wiki!
 
-###A minecraft mod 1.12.2-14.23.2.2618
+A minecraft mod 1.12.2-14.23.2.2618
 
 ### Mcbbs LunLun18
 ### Wiki https://github.com/ArtoriasL/DarkSword/wiki
