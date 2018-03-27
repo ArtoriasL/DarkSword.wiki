@@ -1,4 +1,6 @@
-# 欢迎来到 DarkSword wiki!
+# ![title](https://github.com/ArtoriasL/DarkSword/blob/AllenZhang/screenshots_/title3.png?raw=true)
+## 欢迎来到 DarkSword wiki!
+
 
 A minecraft mod 1.12.2-14.23.2.2618
 
