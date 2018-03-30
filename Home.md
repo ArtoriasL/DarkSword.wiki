@@ -11,5 +11,5 @@ A minecraft mod 1.12.2-14.23.2.2618
 ### 微博: 阿伦_stu https://weibo.com/u/3946440613?refer_flag=1001030102_
 ### QQ: 116802730
 ### 邮箱: artorias.lun@gmail.com
-### 微信: 伦
+### 微信: artoriasL
 ### Twitter：@AllenZStudio
